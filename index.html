@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Intro Section with Dropdown Navigation</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <img
+                src="images/logo.svg"
+                alt="Snap logo">
+        </div>
+
+        <button class="menu-btn">
+            <img
+              src="images/icon-menu.svg" alt="Open Menu">
+        </button>
+
+        <nav>
+
+    <button class="close-btn">
+        <img
+            src="images/icon-close-menu.svg"
+            alt="Close Menu">
+    </button>
+
+    <ul class="nav-links">
+
+        <li class="dropdown">
+
+            <button class="dropdown-btn">
+                Features
+                <img
+                    src="images/icon-arrow-down.svg"
+                    alt="">
+            </button>
+
+            <ul class="dropdown-menu">
+
+                <li>
+                    <a href="#">
+                        <img
+                            src="images/icon-todo.svg"
+                            alt="">
+                        Todo List
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <img
+                            src="images/icon-calendar.svg"
+                            alt="">
+                        Calendar
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <img
+                            src="images/icon-reminders.svg"
+                            alt="">
+                        Reminders
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <img
+                            src="images/icon-planning.svg"
+                            alt="">
+                        Planning
+                    </a>
+                </li>
+
+            </ul>
+
+        </li>
+
+        <li class="dropdown">
+
+            <button class="dropdown-btn">
+                Company
+                <img
+                    src="images/icon-arrow-down.svg"
+                    alt="">
+            </button>
+
+              <ul class="dropdown-menu">
+
+                <li><a href="#">History</a></li>
+                <li><a href="#">Our Team</a></li>
+                <li><a href="#">Blog</a></li>
+
+              </ul>
+
+              </li>
+
+              <li>
+                <a href="#">Careers</a>
+              </li>
+
+                <li>
+                  <a href="#">About</a>
+                </li>
+
+              </ul>
+
+            </nav>
+        <div class="auth-buttons">
+
+            <button class="login">
+                Login
+            </button>
+
+            <button class="register">
+                Register
+            </button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <h1>
+                    Make remote work
+                </h1>
+
+                <p>
+                    Get your team in sync, no matter your location. Streamline
+                    processes, create team rituals, and watch productivity soar.
+                </p>
+
+                <button class="learn-more">
+                    Learn more
+                </button>
+
+                <div class="clients">
+
+                    <img
+                        src="images/client-databiz.svg"
+                        alt="Databiz">
+
+                    <img
+                        src="images/client-audiophile.svg"
+                        alt="Audiophile">
+
+                    <img
+                        src="images/client-meet.svg"
+                        alt="Meet">
+
+                    <img
+                        src="images/client-maker.svg"
+                        alt="Maker">
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <picture>
+
+                    <source
+                        media="(max-width: 768px)"
+                        srcset="images/image-hero-mobile.png">
+
+                    <img
+                        src="images/image-hero-desktop.png"
+                        alt="Hero image">
+
+                </picture>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

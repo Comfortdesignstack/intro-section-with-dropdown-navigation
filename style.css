@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Epilogue', sans-serif;
+    background-color: hsl(0, 0%, 98%);
+    color: hsl(0, 0%, 8%);
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: hsl(0, 0%, 41%);
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 3rem;
+}
+
+.logo img {
+    display: block;
+}
+
+nav {
+    flex: 1;
+    margin-left: 4rem;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a,
+.dropdown-btn {
+    color: hsl(0, 0%, 41%);
+    font-size: 0.95rem;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.dropdown-btn:hover {
+    color: hsl(0, 0%, 8%);
+}
+
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.login {
+    color: hsl(0, 0%, 41%);
+}
+
+.register {
+    border: 2px solid hsl(0, 0%, 41%);
+    border-radius: 12px;
+    padding: .8rem 1.4rem;
+    color: hsl(0, 0%, 41%);
+    transition: .3s;
+}
+
+.register:hover {
+    color: hsl(0, 0%, 8%);
+    border-color: hsl(0, 0%, 8%);
+}
+
+.hero {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6rem;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 4.5rem;
+    line-height: 1;
+    margin-bottom: 3rem;
+}
+
+.hero-text p {
+    color: hsl(0, 0%, 41%);
+    line-height: 1.7;
+    max-width: 450px;
+    margin-bottom: 3rem;
+}
+
+.learn-more {
+    background: hsl(0, 0%, 8%);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.learn-more:hover {
+    background: transparent;
+    color: hsl(0, 0%, 8%);
+    border: 2px solid hsl(0, 0%, 8%);
+}
+
+.clients {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 6rem;
+}
+
+.clients img {
+    max-width: 100%;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    display: block;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-btn {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: .95rem;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 2.5rem;
+    left: 0;
+    display: none;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 15px 30px rgba(0,0,0,.12);
+    min-width: 170px;
+}
+
+.dropdown-menu li {
+    margin-bottom: 1rem;
+}
+
+.dropdown-menu li:last-child {
+    margin-bottom: 0;
+}
+
+.dropdown-menu a {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    color: hsl(0, 0%, 41%);
+}
+
+.dropdown-menu a:hover {
+    color: hsl(0, 0%, 8%);
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-btn img {
+    transition: .3s;
+}
+
+.dropdown-btn img.rotate {
+    transform: rotate(180deg);
+}
+
+.menu-btn,
+.close-btn {
+    display: none;
+}
+
+@media (max-width:768px){
+
+    header{
+        padding:1.5rem;
+    }
+
+    .menu-btn{
+        display:block;
+        margin-left:auto;
+    }
+
+    .auth-buttons{
+        display:none;
+    }
+
+    nav{
+        position:fixed;
+        top:0;
+        right:-100%;
+        width:250px;
+        height:100vh;
+        background:#fff;
+        padding:2rem;
+        transition:.3s;
+        z-index:1000;
+        margin-left:0;
+    }
+
+    nav.active{
+        right:0;
+    }
+
+    .close-btn{
+        display:block;
+        margin-left:auto;
+        margin-bottom:2rem;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:1.5rem;
+    }
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding:2rem;
+        gap:3rem;
+    }
+
+    .hero-text h1{
+        font-size:2.2rem;
+        margin-bottom:1.5rem;
+    }
+
+    .hero-text p{
+        margin:0 auto 2rem;
+    }
+
+    .clients{
+        justify-content:center;
+        margin-top:3rem;
+        flex-wrap:wrap;
+    }
+
+    .hero-image img{
+        width:100%;
+    }
+
+}
